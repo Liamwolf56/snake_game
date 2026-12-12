@@ -1,0 +1,19 @@
+{
+  "active_player": "l",
+  "players": {
+    "Player1": {
+      "unlocked_level": 1,
+      "current_level": 1,
+      "total_score": 0,
+      "games_played": 0,
+      "boards_filled": 0
+    },
+    "l": {
+      "unlocked_level": 1,
+      "current_level": 1,
+      "total_score": 0,
+      "games_played": 1,
+      "boards_filled": 0
+    }
+  }
+}
